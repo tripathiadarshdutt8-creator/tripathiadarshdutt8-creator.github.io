@@ -22,7 +22,7 @@ nav a{color:#4a2a12;font-weight:600;margin:0 13px}
 .btn{display:inline-block;background:linear-gradient(135deg,#ff8a00,#e63900);color:#fff!important;padding:14px 28px;border-radius:50px;font-weight:700;box-shadow:0 12px 28px rgba(230,80,0,.35);border:0;cursor:pointer;font-size:16px}
 .btn.white{background:#fff;color:#b33a00!important}
 .btn.green{background:#22b85c;width:100%}
-.hero{min-height:92vh;color:#fff;text-align:center;display:flex;align-items:center;justify-content:center;padding:90px 20px;background:linear-gradient(rgba(10,4,0,.58),rgba(70,20,0,.78)),radial-gradient(circle at 50% 88%,#ffb347 0,#ff6a00 28%,#7a1c00 58%,#140700 100%)}
+.hero{min-height:92vh;color:#fff;text-align:center;display:flex;align-items:center;justify-content:center;padding:90px 20px;background:linear-gradient(rgba(10,4,0,.58),rgba(70,20,0,.78)),url('badi%20aarti.PNG') center/cover}
 .hero .since{letter-spacing:4px;color:#ffd27a;font-weight:700}
 .hero h1{font-size:clamp(42px,8vw,84px);line-height:1.04;margin:18px 0}
 .hero h1 span{color:#ffb347}
@@ -39,24 +39,26 @@ h2{text-align:center;font-size:clamp(32px,5vw,52px);color:#7a1c00;margin:10px 0 
 .about{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
 .about h2,.about .kicker{text-align:left}
 .about p{color:#5f4128;line-height:1.85;margin-bottom:16px}
-.photo{min-height:430px;border-radius:28px;background:linear-gradient(160deg,#ffb347,#e63900 55%,#4a1400);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px;box-shadow:0 25px 55px rgba(120,45,0,.3)}
-.photo .big{font-size:85px}
+.photo{min-height:430px;border-radius:28px;overflow:hidden;box-shadow:0 25px 55px rgba(120,45,0,.3)}
+.photo img{width:100%;height:100%;min-height:430px;object-fit:cover;display:block}
 .ticks{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:22px 0;font-weight:600}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:24px}
 .card{background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 16px 42px rgba(110,50,0,.13);transition:.3s}
 .card:hover{transform:translateY(-7px)}
-.card .pic{height:175px;display:flex;align-items:center;justify-content:center;font-size:68px;color:#fff;background:linear-gradient(145deg,#ffb347,#e63900,#6d1a00)}
+.card .pic{height:175px;overflow:hidden}
+.card .pic img{width:100%;height:100%;object-fit:cover;display:block}
 .card .body{padding:24px}
 .card h3{font-size:23px;color:#7a1c00;margin-bottom:9px}
 .card p{color:#73543a;line-height:1.65;margin-bottom:18px}
 .card .btn{padding:11px 21px;font-size:14px}
 .dark{background:#1c0d03;color:#fff}
 .dark h2{color:#ffb347}.dark .sub{color:#f0d4b2}
-.jaimal{text-align:center;background:linear-gradient(rgba(20,7,0,.82),rgba(90,25,0,.88)),radial-gradient(circle at 50% 100%,#ff8a00,#2a0d00 70%)}
+.jaimal{text-align:center;background:linear-gradient(rgba(20,7,0,.82),rgba(90,25,0,.88)),url('jaimaal%20entry.jpeg') center/cover}
 .jaimal p{max-width:820px;margin:0 auto 30px;line-height:1.85;color:#ffe8ca;font-size:18px}
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
-.gallery div{height:260px;border-radius:22px;background:linear-gradient(160deg,#ffc46b,#e63900,#451300);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:55px}
-.gallery span{font-size:16px;font-weight:700;margin-top:10px}
+.gallery div{height:260px;border-radius:22px;overflow:hidden;position:relative}
+.gallery img{width:100%;height:100%;object-fit:cover;display:block}
+.gallery span{position:absolute;left:0;right:0;bottom:0;padding:12px;color:#fff;font-size:16px;font-weight:700;text-align:center;background:linear-gradient(transparent,rgba(0,0,0,.75))}
 .video{max-width:920px;margin:auto;aspect-ratio:16/9;border-radius:28px;background:radial-gradient(circle,#7a2b00,#160800 72%);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;box-shadow:0 25px 60px rgba(0,0,0,.35)}
 .play{width:88px;height:88px;border-radius:50%;background:#e63900;display:flex;align-items:center;justify-content:center;font-size:36px;margin-bottom:16px}
 .steps .card{text-align:center;padding:32px 24px}
@@ -103,11 +105,11 @@ footer p,footer a{color:#e8cda9;line-height:1.9;display:block}
 </div></div>
 
 <section id="about"><div class="wrap about">
-<div class="photo"><div class="big">🪔</div><h3>PHOTO YAHAN LAGEGI</h3><p>Teri apni Ganga Aarti wali photo</p></div>
+<div class="photo"><img src="meri%20khud%20ki%20photo.PNG" alt="Ganga Aarti Event Banaras Kashi"></div>
 <div>
 <div class="kicker">ABOUT US</div>
 <h2>Creating Divine Moments</h2>
-<p>Hum sirf ek program nahi karte, hum Kashi ke ghaton wali pavitra urja aapke function me le aate hain. Jab shankh bajta hai, mantra goonjta hai aur aarti ki roshni uthती hai, toh poora mahaul badal jata hai.</p>
+<p>Hum sirf ek program nahi karte, hum Kashi ke ghaton wali pavitra urja aapke function me le aate hain. Jab shankh bajta hai, mantra goonjta hai aur aarti ki roshni uthti hai, toh poora mahaul badal jata hai.</p>
 <p>Wedding ho, Jaimal Entry ho, Haldi ho ya ghar ki puja, hamari team poora setup lekar aapke sheher aati hai. Aapko kuch arrange nahi karna padta.</p>
 <div class="ticks"><span>✅ Kashi ke pandit ji</span><span>✅ All India service</span><span>✅ Poora setup hamara</span><span>✅ Time par taiyaari</span></div>
 <a class="btn" href="#book">Apni Date Book Karein</a>
@@ -127,20 +129,20 @@ footer p,footer a{color:#e8cda9;line-height:1.9;display:block}
 
 <section id="gallery"><div class="wrap">
 <div class="kicker">GALLERY</div><h2>Divine Moments</h2>
-<p class="sub">Yaha teri apni photo lagegi jo hum teri video se nikalenge.</p>
+<p class="sub">Hamare divya pal, aapki shaadi ke liye.</p>
 <div class="gallery">
-<div>🪔<span>PHOTO 1 • Jaimal Entry</span></div>
-<div>🔥<span>PHOTO 2 • Badi Aarti</span></div>
-<div>🌊<span>PHOTO 3 • Ganga Darshan</span></div>
-<div>🙏<span>PHOTO 4 • Hamari Team</span></div>
-<div>🐚<span>PHOTO 5 • Shankhnaad</span></div>
-<div>🌸<span>PHOTO 6 • Phool Varsha</span></div>
+<div><img src="jaimaal%20entry.jpeg" alt="Jaimal Entry"><span>Jaimal Entry</span></div>
+<div><img src="badi%20aarti.PNG" alt="Badi Aarti"><span>Badi Aarti</span></div>
+<div><img src="ganga%20darsan.WEBP" alt="Ganga Darshan"><span>Ganga Darshan</span></div>
+<div><img src="meri%20team.PNG" alt="Hamari Team"><span>Hamari Team</span></div>
+<div><img src="shankhnaand.WEBP" alt="Shankhnaad"><span>Shankhnaad</span></div>
+<div><img src="phool%20varsha.PNG" alt="Phool Varsha"><span>Phool Varsha</span></div>
 </div></div></section>
 
 <section class="dark"><div class="wrap">
 <div class="kicker">WATCH</div><h2>Hamara Video</h2>
 <p class="sub">Yaha tera asli video lagega, YouTube se, taaki website halki rahe aur video turant chale.</p>
-<div class="video"><div class="play">▶</div><h3>VIDEO YAHAN LAGEGA</h3><p>Ganga Aarti Event Banaras (Kashi)</p></div>
+<div class="video"><div class="play">▶️</div><h3>VIDEO YAHAN LAGEGA</h3><p>Ganga Aarti Event Banaras (Kashi)</p></div>
 </div></section>
 
 <section><div class="wrap">
@@ -198,38 +200,22 @@ footer p,footer a{color:#e8cda9;line-height:1.9;display:block}
 <a style="background:#22b85c" href="https://wa.me/919219755119">💬</a>
 <a style="background:#e65c00" href="tel:+919219755119">📞</a>
 </div>
-<section style="padding:40px 20px;text-align:center">
-<h2>Hamari Gallery</h2>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;max-width:1000px;margin:20px auto">
-<img src="badi%20aarti.PNG" alt="Badi Aarti" style="width:100%;height:220px;object-fit:cover;border-radius:14px">
-<img src="ganga%20aarti%20darsan.PNG" alt="Ganga Aarti Darsan" style="width:100%;height:220px;object-fit:cover;border-radius:14px">
-<img src="shankhnaand.WEBP" alt="Shankhnaand" style="width:100%;height:220px;object-fit:cover;border-radius:14px">
-<img src="ganga%20darsan.WEBP" alt="Ganga Darsan" style="width:100%;height:220px;object-fit:cover;border-radius:14px">
-<img src="temple%20darsan.PNG" alt="Temple Darsan" style="width:100%;height:220px;object-fit:cover;border-radius:14px">
-<img src="jaimaal%20entry.jpeg" alt="Jaimaal Entry" style="width:100%;height:220px;object-fit:cover;border-radius:14px">
-<img src="phool%20varsha.PNG" alt="Phool Varsha" style="width:100%;height:220px;object-fit:cover;border-radius:14px">
-<img src="yagy.PNG" alt="Yagy" style="width:100%;height:220px;object-fit:cover;border-radius:14px">
-<img src="astrology.jpeg" alt="Astrology" style="width:100%;height:220px;object-fit:cover;border-radius:14px">
-<img src="event%20planing.PNG" alt="Event Planing" style="width:100%;height:220px;object-fit:cover;border-radius:14px">
-<img src="meri%20team.PNG" alt="Meri Team" style="width:100%;height:220px;object-fit:cover;border-radius:14px">
-<img src="meri%20khud%20ki%20photo.PNG" alt="Meri Khud Ki Photo" style="width:100%;height:220px;object-fit:cover;border-radius:14px">
-</div>
-</section>
+
 <script>
 const services=[
-["🪔","Ganga Aarti Planning","Wedding aur bade event ke liye poori Ganga Aarti ki planning, pandit ji, setup aur saaman ke saath."],
-["🎉","Event Planning","Haldi, Mehndi, Jaimal, Reception, poora spiritual event hum sambhalte hain."],
-["✨","Jaimal Entry","Shankhnaad, phool varsha aur badi aarti ke saath royal Jaimal entry."],
-["🔮","Astrology","Kundli, shubh muhurat aur jyotish salah anubhavi pandit ji se."],
-["🛕","Kashi Darshan","Kashi ke prasiddh mandir aur ghaton ka vyavasthit darshan program."],
-["🙏","Temple Darshan","Shri Kashi Vishwanath ji samet pramukh mandiron ke darshan ki vyavastha."],
-["🌊","Ganga Aarti Darshan","Ghat par baith kar ya boat se Maa Ganga ki aarti ka divya darshan."],
-["🔥","Ritualistic Puja","Havan, Satyanarayan Katha, Griha Pravesh aur sabhi prakar ki puja."],
-["📿","Karmkand","Sabhi sanskar aur karmkand, poori vidhi vidhan ke saath."],
-["👳","Expert Wedding Pandit","Kashi ke anubhavi pandit ji, har mantra ka arth samjha kar vivah sampann karate hain."]];
+["badi%20aarti.PNG","Ganga Aarti Planning","Wedding aur bade event ke liye poori Ganga Aarti ki planning, pandit ji, setup aur saaman ke saath."],
+["event%20planing.PNG","Event Planning","Haldi, Mehndi, Jaimal, Reception, poora spiritual event hum sambhalte hain."],
+["jaimaal%20entry.jpeg","Jaimal Entry","Shankhnaad, phool varsha aur badi aarti ke saath royal Jaimal entry."],
+["astrology.jpeg","Astrology","Kundli, shubh muhurat aur jyotish salah anubhavi pandit ji se."],
+["ganga%20darsan.WEBP","Kashi Darshan","Kashi ke prasiddh mandir aur ghaton ka vyavasthit darshan program."],
+["temple%20darsan.PNG","Temple Darshan","Shri Kashi Vishwanath ji samet pramukh mandiron ke darshan ki vyavastha."],
+["ganga%20aarti%20darsan.PNG","Ganga Aarti Darshan","Ghat par baith kar ya boat se Maa Ganga ki aarti ka divya darshan."],
+["yagy.PNG","Ritualistic Puja","Havan, Satyanarayan Katha, Griha Pravesh aur sabhi prakar ki puja."],
+["shankhnaand.WEBP","Karmkand","Sabhi sanskar aur karmkand, poori vidhi vidhan ke saath."],
+["meri%20team.PNG","Expert Wedding Pandit","Kashi ke anubhavi pandit ji, har mantra ka arth samjha kar vivah sampann karate hain."]];
 document.getElementById('cards').innerHTML=services.map(s=>
-`<div class="card"><div class="pic">${s[0]}</div><div class="body"><h3>${s[1]}</h3><p>${s[2]}</p><a class="btn" href="https://wa.me/919219755119?text=${encodeURIComponent('Namaste, mujhe '+s[1]+' ki jaankari chahiye')}">Book Karein</a></div></div>`).join('');
-document.getElementById('service').innerHTML=services.map(s=>`<option>${s[1]}</option>`).join('');
+<div class="card"><div class="pic"><img src="${s[0]}" alt="${s[1]}"></div><div class="body"><h3>${s[1]}</h3><p>${s[2]}</p><a class="btn" href="https://wa.me/919219755119?text=${encodeURIComponent('Namaste, mujhe '+s[1]+' ki jaankari chahiye')}">Book Karein</a></div></div>).join('');
+document.getElementById('service').innerHTML=services.map(s=><option>${s[1]}</option>).join('');
 function sendWA(e){e.preventDefault();
 const t='Namaste, main '+name.value+' hu.\nService: '+service.value+'\nDate: '+date.value+'\nSheher: '+city.value+'\nMobile: '+phone.value+'\n'+msg.value;
 location.href='https://wa.me/919219755119?text='+encodeURIComponent(t);}
