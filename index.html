@@ -226,5 +226,12 @@ function sendWA(e){e.preventDefault();
 var t='Namaste, main '+document.getElementById('name').value+' hu.\nService: '+document.getElementById('service').value+'\nDate: '+document.getElementById('date').value+'\nSheher: '+document.getElementById('city').value+'\nMobile: '+document.getElementById('phone').value+'\n'+document.getElementById('msg').value;
 location.href='https://wa.me/919219755119?text='+encodeURIComponent(t);}
 </script>
-</body>
+<script>
+document.querySelectorAll('*').forEach(function(e){
+  var t=e.textContent.trim();
+  if(e.children.length===0 && t.length>0 && t.length<=4 && e.getBoundingClientRect().top<180 && /[^\x00-\x7F]/.test(t)){
+    e.innerHTML='<img src="hologram.PNG" style="width:52px;height:52px;border-radius:50%;object-fit:cover;display:block">';
+  }
+});
+</script></body>
 </html>
