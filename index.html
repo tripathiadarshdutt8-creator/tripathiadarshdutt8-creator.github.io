@@ -201,7 +201,7 @@ footer p,footer a{color:#e8cda9;line-height:1.9;display:block}
 <a style="background:#e65c00" href="tel:+919219755119">📞</a>
 </div>
 
-<script>
+<script><script>
 const services=[
 ["badi%20aarti.PNG","Ganga Aarti Planning","Wedding aur bade event ke liye poori Ganga Aarti ki planning, pandit ji, setup aur saaman ke saath."],
 ["event%20planing.PNG","Event Planning","Haldi, Mehndi, Jaimal, Reception, poora spiritual event hum sambhalte hain."],
@@ -213,11 +213,17 @@ const services=[
 ["yagy.PNG","Ritualistic Puja","Havan, Satyanarayan Katha, Griha Pravesh aur sabhi prakar ki puja."],
 ["shankhnaand.WEBP","Karmkand","Sabhi sanskar aur karmkand, poori vidhi vidhan ke saath."],
 ["meri%20team.PNG","Expert Wedding Pandit","Kashi ke anubhavi pandit ji, har mantra ka arth samjha kar vivah sampann karate hain."]];
-document.getElementById('cards').innerHTML=services.map(s=>
-<div class="card"><div class="pic"><img src="${s[0]}" alt="${s[1]}"></div><div class="body"><h3>${s[1]}</h3><p>${s[2]}</p><a class="btn" href="https://wa.me/919219755119?text=${encodeURIComponent('Namaste, mujhe '+s[1]+' ki jaankari chahiye')}">Book Karein</a></div></div>).join('');
-document.getElementById('service').innerHTML=services.map(s=><option>${s[1]}</option>).join('');
+var html='';
+for(var i=0;i<services.length;i++){
+var s=services[i];
+html+='<div class="card"><div class="pic"><img src="'+s[0]+'" alt="'+s[1]+'"></div><div class="body"><h3>'+s[1]+'</h3><p>'+s[2]+'</p><a class="btn" href="https://wa.me/919219755119?text='+encodeURIComponent('Namaste, mujhe '+s[1]+' ki jaankari chahiye')+'">Book Karein</a></div></div>';
+}
+document.getElementById('cards').innerHTML=html;
+var opt='';
+for(var j=0;j<services.length;j++){opt+='<option>'+services[j][1]+'</option>';}
+document.getElementById('service').innerHTML=opt;
 function sendWA(e){e.preventDefault();
-const t='Namaste, main '+name.value+' hu.\nService: '+service.value+'\nDate: '+date.value+'\nSheher: '+city.value+'\nMobile: '+phone.value+'\n'+msg.value;
+var t='Namaste, main '+document.getElementById('name').value+' hu.\nService: '+document.getElementById('service').value+'\nDate: '+document.getElementById('date').value+'\nSheher: '+document.getElementById('city').value+'\nMobile: '+document.getElementById('phone').value+'\n'+document.getElementById('msg').value;
 location.href='https://wa.me/919219755119?text='+encodeURIComponent(t);}
 </script>
 </body>
